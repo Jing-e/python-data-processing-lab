@@ -23,11 +23,16 @@
 │   ├── 20244080217_曾静_hw03.ipynb
 │   ├── iris.csv
 │   └── iris_corrected.csv
-└── hw04/                     作业4：正则表达式与结构化网页数据
-    └── 20244080217_曾静_hw04.ipynb
+├── hw04/                     作业4：正则表达式与结构化网页数据
+│   └── 20244080217_曾静_hw04.ipynb
+└── hw05/                     作业5：UNIX/Linux 命令与文件处理
+    ├── 20244080217_曾静_hw05.ipynb
+    ├── file_row_processing.sh
+    ├── rows.txt
+    └── post_processing_file.txt
 ```
 
 ## 运行环境
 
-- 独立 conda 虚拟环境（非 base）：`exp01_env`（exp01 / exp02 / exp03）、`hw01_env`（hw01 / hw02 / hw03 / hw04），均 Python 3.9
+- 独立 conda 虚拟环境（非 base）：`exp01_env`（exp01 / exp02 / exp03）、`hw01_env`（hw01 / hw02 / hw03 / hw04 / hw05），均 Python 3.9
 - Jupyter Notebook
